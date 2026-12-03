@@ -1,0 +1,181 @@
+{
+  "info": {
+    "_postman_id": "f0f5bcd9-08bf-4985-9677-eba2be928c14",
+    "name": "general ledgure",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47337398",
+    "_collection_link": "https://go.postman.co/collection/47337398-f0f5bcd9-08bf-4985-9677-eba2be928c14?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "General ledgure",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            },
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "d580e839c1d27f80fbdf92bca8630493c555802cc032fcd575e6c73df8c3c74a",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "2a935229affa6a3d6fdf1b76adf3ad53e42b97e9913f5a5df28697340e56b297",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"line\": {\r\n        \"items\": [\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1140\"\r\n                },\r\n                \"credit\": 8113.05,\r\n                \"memo\": \"Take home\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"923\"\r\n                },\r\n                \"debit\": 10384.62\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"861\"\r\n                },\r\n                \"debit\": 5677.0,\r\n                \"memo\": \"Employee Name\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1141\"\r\n                },\r\n                \"credit\": 3386.63\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 222.33,\r\n                \"memo\": \"Medicare EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 950.67,\r\n                \"memo\": \"Social Security EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1145\"\r\n                },\r\n                \"credit\": 1.2,\r\n                \"memo\": \"SUI EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1144\"\r\n                },\r\n                \"credit\": 972.03\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1146\"\r\n                },\r\n                \"credit\": 69.39,\r\n                \"memo\": \"Medicare Surtax EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 222.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"934\"\r\n                },\r\n                \"debit\": 222.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 15333.4,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"934\"\r\n                },\r\n                \"debit\": 15333.4,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 1606.16,\r\n                \"memo\": \"Pre tax\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"462\"\r\n                },\r\n                \"credit\": 11.94,\r\n                \"memo\": \"Accident Ins\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 18.18,\r\n                \"memo\": \"Dental\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1153\"\r\n                },\r\n                \"credit\": 364.58,\r\n                \"memo\": \"HSA Payable\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 342.24,\r\n                \"memo\": \"Medical\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 481.85,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"931\"\r\n                },\r\n                \"debit\": 481.85,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"class\": {\r\n                    \"id\": \"2\",\r\n                    \"refName\": \"N/A\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1140\"\r\n                },\r\n                \"credit\": 1955.13,\r\n                \"memo\": \"Take home\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"901\"\r\n                },\r\n                \"debit\": 2980.77\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1141\"\r\n                },\r\n                \"credit\": 216.59\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 39.33,\r\n                \"memo\": \"Medicare EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 168.16,\r\n                \"memo\": \"Social Security EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1144\"\r\n                },\r\n                \"credit\": 110.76\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1146\"\r\n                },\r\n                \"credit\": 13.56,\r\n                \"memo\": \"Medicare Surtax EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 39.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"910\"\r\n                },\r\n                \"debit\": 39.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 2712.18,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"910\"\r\n                },\r\n                \"debit\": 2712.18,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1145\"\r\n                },\r\n                \"credit\": 62.6,\r\n                \"memo\": \"SUI ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"912\"\r\n                },\r\n                \"debit\": 62.6,\r\n                \"memo\": \"SUI ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 208.65,\r\n                \"memo\": \"Pre tax\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 3.85,\r\n                \"memo\": \"Dental\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 264.18,\r\n                \"memo\": \"Medical\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 89.42,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"907\"\r\n                },\r\n                \"debit\": 89.42,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1143\"\r\n                },\r\n                \"credit\": 9.45,\r\n                \"memo\": \"FUTA\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"909\"\r\n                },\r\n                \"debit\": 9.45,\r\n                \"memo\": \"FUTA\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1051\"\r\n                },\r\n                \"credit\": 3.78,\r\n                \"memo\": \"FUTA\"\r\n            }\r\n        ]\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/journalEntry",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "journalEntry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create General ledgure",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "2a935229affa6a3d6fdf1b76adf3ad53e42b97e9913f5a5df28697340e56b297",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "d580e839c1d27f80fbdf92bca8630493c555802cc032fcd575e6c73df8c3c74a",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"line\": {\r\n        \"items\": [\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1140\"\r\n                },\r\n                \"credit\": 8113.05,\r\n                \"memo\": \"Take home\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"923\"\r\n                },\r\n                \"debit\": 10384.62\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"861\"\r\n                },\r\n                \"debit\": 5677.0,\r\n                \"memo\": \"Employee Name\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1141\"\r\n                },\r\n                \"credit\": 3386.63\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 222.33,\r\n                \"memo\": \"Medicare EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 950.67,\r\n                \"memo\": \"Social Security EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1145\"\r\n                },\r\n                \"credit\": 1.2,\r\n                \"memo\": \"SUI EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1144\"\r\n                },\r\n                \"credit\": 972.03\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1146\"\r\n                },\r\n                \"credit\": 69.39,\r\n                \"memo\": \"Medicare Surtax EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 222.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"934\"\r\n                },\r\n                \"debit\": 222.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 15333.4,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"934\"\r\n                },\r\n                \"debit\": 15333.4,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 1606.16,\r\n                \"memo\": \"Pre tax\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"462\"\r\n                },\r\n                \"credit\": 11.94,\r\n                \"memo\": \"Accident Ins\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 18.18,\r\n                \"memo\": \"Dental\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1153\"\r\n                },\r\n                \"credit\": 364.58,\r\n                \"memo\": \"HSA Payable\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 342.24,\r\n                \"memo\": \"Medical\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 481.85,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"4219\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"931\"\r\n                },\r\n                \"debit\": 481.85,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"class\": {\r\n                    \"id\": \"2\",\r\n                    \"refName\": \"N/A\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1140\"\r\n                },\r\n                \"credit\": 1955.13,\r\n                \"memo\": \"Take home\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"901\"\r\n                },\r\n                \"debit\": 2980.77\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1141\"\r\n                },\r\n                \"credit\": 216.59\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 39.33,\r\n                \"memo\": \"Medicare EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 168.16,\r\n                \"memo\": \"Social Security EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1144\"\r\n                },\r\n                \"credit\": 110.76\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1146\"\r\n                },\r\n                \"credit\": 13.56,\r\n                \"memo\": \"Medicare Surtax EE\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 39.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"910\"\r\n                },\r\n                \"debit\": 39.33,\r\n                \"memo\": \"Medicare ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1142\"\r\n                },\r\n                \"credit\": 2712.18,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"910\"\r\n                },\r\n                \"debit\": 2712.18,\r\n                \"memo\": \"Social Security ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1145\"\r\n                },\r\n                \"credit\": 62.6,\r\n                \"memo\": \"SUI ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"912\"\r\n                },\r\n                \"debit\": 62.6,\r\n                \"memo\": \"SUI ER\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 208.65,\r\n                \"memo\": \"Pre tax\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 3.85,\r\n                \"memo\": \"Dental\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1150\"\r\n                },\r\n                \"credit\": 264.18,\r\n                \"memo\": \"Medical\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1152\"\r\n                },\r\n                \"credit\": 89.42,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"907\"\r\n                },\r\n                \"debit\": 89.42,\r\n                \"memo\": \"401(K) ER Match\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1143\"\r\n                },\r\n                \"credit\": 9.45,\r\n                \"memo\": \"FUTA\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"909\"\r\n                },\r\n                \"debit\": 9.45,\r\n                \"memo\": \"FUTA\"\r\n            },\r\n            {\r\n                \"entity\": {\r\n                    \"id\": \"2454\"\r\n                },\r\n                \"department\": {\r\n                    \"id\": \"111\"\r\n                },\r\n                \"account\": {\r\n                    \"id\": \"1051\"\r\n                },\r\n                \"credit\": 3.78,\r\n                \"memo\": \"FUTA\"\r\n            }\r\n        ]\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/journalEntry",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "journalEntry"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

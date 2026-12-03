@@ -1,0 +1,134 @@
+{
+  "info": {
+    "_postman_id": "e6652b80-51ff-477d-ae80-b274589a091a",
+    "name": "Item Reciept",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47337398",
+    "_collection_link": "https://go.postman.co/collection/47337398-e6652b80-51ff-477d-ae80-b274589a091a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create Item reciept",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"createdFrom\": {\r\n    \"id\": \"909793\",\r\n    \"refName\": \"Purchase Order #P32037\"\r\n\r\n  },\r\n  \"location\": {\r\n    \"id\": \"6\"\r\n  },\r\n  \"item\": {\r\n    \"items\": [\r\n      {\r\n        \"orderLine\": 1,\r\n        \"item\": {\r\n          \"id\": \"105012\"\r\n        },\r\n        \"itemReceive\": true,\r\n        \"quantity\": 100,\r\n        \"location\": {\r\n          \"id\": \"6\"\r\n        }\r\n        // \"inventoryDetail\": {\r\n        //   \"inventoryAssignment\": {\r\n        //     \"items\": [\r\n        //       {\r\n        //         \"quantity\": 2\r\n        //       }\r\n        //     ]\r\n        //   }\r\n        // }\r\n      }\r\n    ]\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/purchaseorder/909793/!transform/itemreceipt",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "purchaseorder",
+            "909793",
+            "!transform",
+            "itemreceipt"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Item reciept",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "2a935229affa6a3d6fdf1b76adf3ad53e42b97e9913f5a5df28697340e56b297",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "d580e839c1d27f80fbdf92bca8630493c555802cc032fcd575e6c73df8c3c74a",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/itemreceipt",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "itemreceipt"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

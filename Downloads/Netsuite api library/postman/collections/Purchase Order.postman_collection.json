@@ -1,0 +1,79 @@
+{
+  "info": {
+    "_postman_id": "3d82eb35-16f3-4092-9a60-fb61f96ac047",
+    "name": "Purchase Order",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47337398",
+    "_collection_link": "https://go.postman.co/collection/47337398-3d82eb35-16f3-4092-9a60-fb61f96ac047?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Purchase Order",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/purchaseOrder/{purchase order id}?expandSubResources=true",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "purchaseOrder",
+            "{purchase order id}"
+          ],
+          "query": [
+            {
+              "key": "expandSubResources",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Purchase Order",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\t\r\n{\r\n//   \"customForm\": {\r\n//     \"id\": \"229\"\r\n//   },\r\n\r\n\r\n  \"entity\": {\r\n    \"id\": \"3377\"\r\n  },\r\n  \"subsidiary\": {\r\n    \"id\": \"1\"\r\n  },\r\n  \"department\": {\r\n    \"id\": \"6\"\r\n  },\r\n  \"location\": {\r\n    \"id\": \"1\"\r\n  },\r\n  \"currency\": {\r\n    \"id\": \"1\"\r\n  },\r\n  \"exchangeRate\": 1,\r\n  \"tranDate\": \"2026-11-18\",\r\n  \"shipDate\": \"2026-11-18\",\r\n  \"terms\": {\r\n    \"id\": \"2\"\r\n  },\r\n  \"item\": {\r\n    \"items\": [\r\n      {\r\n        \"item\": {\r\n          \"id\": \"36847\"\r\n        },\r\n        \"description\": \"139 Black FKM 75 duro O-ring\",\r\n        \"quantity\": 300,\r\n        \"rate\": 0.0031,\r\n        \"location\": {\r\n          \"id\": \"1\"\r\n        }\r\n      }\r\n    ]\r\n  }\r\n\r\n\r\n//       ,{\r\n//         \"item\": { \"id\": \"36816\" },\r\n//         \"description\": \"108 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 70,\r\n//         \"rate\": 0.01057,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36822\" },\r\n//         \"description\": \"114 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 100,\r\n//         \"rate\": 0.02302,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36825\" },\r\n//         \"description\": \"117 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 20,\r\n//         \"rate\": 0.02998,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36826\" },\r\n//         \"description\": \"118 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 100,\r\n//         \"rate\": 0.0268,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"15886\" },\r\n//         \"description\": \"218 Silicone 70 Duro O-ring\",\r\n//         \"quantity\": 100,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36911\" },\r\n//         \"description\": \"225 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 20,\r\n//         \"rate\": 0.1161,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36913\" },\r\n//         \"description\": \"227 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 5,\r\n//         \"rate\": 0.134,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"15906\" },\r\n//         \"description\": \"238 Silicone 70 Duro O-ring\",\r\n//         \"quantity\": 10,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"15959\" },\r\n//         \"description\": \"315 Silicone 70 Duro O-ring\",\r\n//         \"quantity\": 10,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"36994\" },\r\n//         \"description\": \"332 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 15,\r\n//         \"rate\": 0.29598,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"80183\" },\r\n//         \"description\": \"342 NBR 70 O-ring\",\r\n//         \"quantity\": 50,\r\n//         \"rate\": 0.0656,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"16009\" },\r\n//         \"description\": \"365 Silicone 70 Duro O-ring\",\r\n//         \"quantity\": 1,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"115562\" },\r\n//         \"description\": \"Sterling Seal 386-04-482X12X12X1 Black EPDM Rubber NSF/ANSI 61 Gasket\",\r\n//         \"quantity\": 4,\r\n//         \"rate\": 4.5,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"81965\" },\r\n//         \"description\": \"452 NBR 70 O-ring\",\r\n//         \"quantity\": 3,\r\n//         \"rate\": 0.5037,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"118015\" },\r\n//         \"description\": \"6 CAMLOCK GASKET, CAM and GROOVE, Black BUNA / NBR\",\r\n//         \"quantity\": 4,\r\n//         \"rate\": 1.83,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"118614\" },\r\n//         \"description\": \"3/4 CAMLOCK GASKET, CAM and GROOVE, Black BUNA / NBR\",\r\n//         \"quantity\": 125,\r\n//         \"rate\": 0.1455,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"118613\" },\r\n//         \"description\": \"3/4 CAMLOCK GASKET, CAM and GROOVE, Black EPDM\",\r\n//         \"quantity\": 100,\r\n//         \"rate\": 0.1455,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"119534\" },\r\n//         \"description\": \"Spiral Wound Gasket, 3 inch pipe size, 150 Class Flange\",\r\n//         \"quantity\": 10,\r\n//         \"rate\": 2.87,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"121460\" },\r\n//         \"description\": \"Expanded Joint Sealant ePTFE, 1/4 wide x 50 feet\",\r\n//         \"quantity\": 1,\r\n//         \"rate\": 21.46,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"121462\" },\r\n//         \"description\": \"Expanded Joint Sealant ePTFE, 3/8 wide x 25 feet\",\r\n//         \"quantity\": 7,\r\n//         \"rate\": 16.1,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"121981\" },\r\n//         \"description\": \"K000102009-1 Finger Saver Safety, Small\",\r\n//         \"quantity\": 12,\r\n//         \"rate\": 27.5,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"72270\" },\r\n//         \"description\": \"010 NBR 70 O-ring\",\r\n//         \"quantity\": 7000,\r\n//         \"rate\": 0.0014,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       },\r\n//       {\r\n//         \"item\": { \"id\": \"37161\" },\r\n//         \"description\": \"007 Black FKM 75 duro O-ring\",\r\n//         \"quantity\": 200,\r\n//         \"rate\": 0.0034,\r\n//         \"location\": { \"id\": \"1\" }\r\n//       }\r\n//     ]\r\n//   }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/purchaseOrder",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "purchaseOrder"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
