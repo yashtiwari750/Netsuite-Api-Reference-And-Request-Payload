@@ -1,0 +1,73 @@
+{
+  "info": {
+    "_postman_id": "14ad54b3-daa2-4452-9950-d043640e0da8",
+    "name": "Inventory Count",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47337398",
+    "_collection_link": "https://go.postman.co/collection/47337398-14ad54b3-daa2-4452-9950-d043640e0da8?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Inventory count",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/inventoryCount",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "inventoryCount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Inventory count",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"item\" : {\r\n    \"items\" : [ {\r\n      \"countLine\" : 1,\r\n      \"snapshotQuantity\" : 89\r\n    } ]\r\n  }\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/inventorycount/{inventory count id}",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "inventorycount",
+            "{inventory count id}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

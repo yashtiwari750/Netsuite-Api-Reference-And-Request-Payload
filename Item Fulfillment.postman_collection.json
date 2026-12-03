@@ -1,0 +1,146 @@
+{
+  "info": {
+    "_postman_id": "71dda475-b065-4a72-873d-2fdb7aef0c4f",
+    "name": "Item Fulfillment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47337398",
+    "_collection_link": "https://go.postman.co/collection/47337398-71dda475-b065-4a72-873d-2fdb7aef0c4f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Item Fulfillment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/itemFulfillment/{fulfillment id}",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "itemFulfillment",
+            "{fulfillment id}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create ITem Fulfillment",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            },
+            {
+              "key": "addParamsToHeader",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"tranDate\": \"2026-10-27\",\r\n  \"shipStatus\": { \"id\": \"B\" },\r\n  \"shipMethod\": { \"id\": \"4\" },\r\n  \"shipAddressList\": { \"id\": \"8175\" },\r\n  \"shipIsResidential\": false,\r\n  \"shipOverride\": false,\r\n  \"exchangeRate\": 1,\r\n  \"custbody_atlas_no_hdn\": { \"id\": \"2\" },\r\n  \"custbody_atlas_yes_hdn\": { \"id\": \"1\" },\r\n  \"item\": {\r\n    \"items\": [\r\n      { \"orderLine\": 1,  \"itemReceive\": true, \"quantity\": 1.0, \"location\": { \"id\": \"1\" } },\r\n      { \"orderLine\": 4,  \"itemReceive\": true, \"quantity\": 1.0, \"location\": { \"id\": \"1\" } },\r\n      { \"orderLine\": 7,  \"itemReceive\": true, \"quantity\": 1.0, \"location\": { \"id\": \"1\" } },\r\n      { \"orderLine\": 10, \"itemReceive\": true, \"quantity\": 1.0, \"location\": { \"id\": \"1\" } },\r\n      { \"orderLine\": 11, \"itemReceive\": true, \"quantity\": 1.0, \"location\": { \"id\": \"1\" } }\r\n    ]\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/salesOrder/{sales Order id }/!transform/itemFulfillment",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "salesOrder",
+            "{sales Order id }",
+            "!transform",
+            "itemFulfillment"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Item Fullfilment",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"tranDate\": \"2026-11-17\",\r\n    \"shipStatus\": {\r\n        \"id\": \"C\"\r\n    },\r\n    \"customForm\": {\r\n        \"id\": \"223\"\r\n    },\r\n    \"shipAddressList\": {\r\n        \"id\": \"11487\"\r\n    },\r\n    \"shipIsResidential\": false,\r\n    \"shipOverride\": false,\r\n    \"exchangeRate\": 1,\r\n    \"memo\": \"WMS shipped, Picklist SO85546-001-P\",\r\n    \"item\": {\r\n        \"items\": [\r\n            {\r\n                \"orderLine\": 1,\r\n                \"itemReceive\": true,\r\n                \"quantity\": 1.0,\r\n                \"location\": {\r\n                    \"id\": \"1\"\r\n                }\r\n            }\r\n        ]\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/itemFulfillment/{Fulfillment id}",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "itemFulfillment",
+            "{Fulfillment id}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
