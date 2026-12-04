@@ -1,0 +1,411 @@
+{
+  "info": {
+    "_postman_id": "cc607419-d82c-4fcf-af20-d312f296035a",
+    "name": "Inventory Count - Inventory Count",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55827726",
+    "_collection_link": "https://go.postman.co/collection/55827726-cc607419-d82c-4fcf-af20-d312f296035a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Inventory Count From Netsuite",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "{{auth_secret_0ik4}}",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "{{auth_secret_10vi}}",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/inventoryCount",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "inventoryCount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Step 1 : Get CurrentDateTime",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "2a935229affa6a3d6fdf1b76adf3ad53e42b97e9913f5a5df28697340e56b297",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "d580e839c1d27f80fbdf92bca8630493c555802cc032fcd575e6c73df8c3c74a",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "prefer",
+            "value": "transient"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "// Get Current Date Time\r\n{\r\n    \"q\": \"SELECT TO_CHAR(CURRENT_DATE, 'YYYY-MM-DD HH24:MI:SS') AS current_datetime FROM DUAL\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/query/v1/suiteql",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "query",
+            "v1",
+            "suiteql"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Step 2 : Get Inventory Count List [SuiteQL]",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "2a935229affa6a3d6fdf1b76adf3ad53e42b97e9913f5a5df28697340e56b297",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "d580e839c1d27f80fbdf92bca8630493c555802cc032fcd575e6c73df8c3c74a",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "prefer",
+            "value": "transient"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"q\": \"SELECT * FROM (SELECT id AS inventory_internal_id, tranid, trandate, createddate, lastmodifieddate FROM transaction WHERE type = 'InvCount' ORDER BY createddate DESC, id DESC) WHERE ROWNUM = 1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/query/v1/suiteql",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "query",
+            "v1",
+            "suiteql"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Step 3 : Get Inventory Count with id",
+      "request": {
+        "auth": {
+          "type": "oauth1",
+          "oauth1": [
+            {
+              "key": "addParamsToHeader",
+              "value": true,
+              "type": "boolean"
+            },
+            {
+              "key": "addEmptyParamsToSign",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "key": "signatureMethod",
+              "value": "HMAC-SHA256",
+              "type": "string"
+            },
+            {
+              "key": "realm",
+              "value": "3847684_SB1",
+              "type": "string"
+            },
+            {
+              "key": "tokenSecret",
+              "value": "{{auth_secret_0ik4}}",
+              "type": "string"
+            },
+            {
+              "key": "token",
+              "value": "51745968d33a6f2b83ebc287e43a5cee678da26fe1da3c3cc957881748b27959",
+              "type": "string"
+            },
+            {
+              "key": "consumerSecret",
+              "value": "{{auth_secret_10vi}}",
+              "type": "string"
+            },
+            {
+              "key": "consumerKey",
+              "value": "e9422eb7e7e30c235781b4e4116a29d1330e1feb391cd299bfd2fca2c4b5d9bd",
+              "type": "string"
+            },
+            {
+              "key": "version",
+              "value": "1.0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://3847684-sb1.suitetalk.api.netsuite.com/services/rest/record/v1/inventorycount/910904?expandSubResources=true",
+          "protocol": "https",
+          "host": [
+            "3847684-sb1",
+            "suitetalk",
+            "api",
+            "netsuite",
+            "com"
+          ],
+          "path": [
+            "services",
+            "rest",
+            "record",
+            "v1",
+            "inventorycount",
+            "910904"
+          ],
+          "query": [
+            {
+              "key": "expandSubResources",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Step 4 : Create Inventory Count in Emanager",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "APIUSER",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "A9#kT7@qZ4!m",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<ImportOperation>\r\n    <Lines>\r\n        <InventoryLine>\r\n            <ReferenceName>test</ReferenceName>\r\n            <ExtProductId>122258</ExtProductId>\r\n        </InventoryLine>\r\n    </Lines>\r\n</ImportOperation>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://192.168.20.141/api/inventorycounts/import",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "20",
+            "141"
+          ],
+          "path": [
+            "api",
+            "inventorycounts",
+            "import"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_password_0cbl",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_10vi",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_0ik4",
+      "secret": true
+    }
+  ]
+}
